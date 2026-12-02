@@ -62,7 +62,7 @@ export default function HomePage() {
           </h1>
           <p>
             Book scheduled maintenance, track live bay progress, and inspect full service logs
-            across Delhi MotoCare’s four NCR service hubs.
+            across AutoVista’s four Delhi NCR service hubs.
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '1.1rem' }}>
             <Link to="/book" className="btn btn-primary">
@@ -80,7 +80,7 @@ export default function HomePage() {
 
         <aside className="hero-panel" aria-label="Service highlights">
           <h2 style={{ margin: '0 0 0.65rem', fontSize: '1rem', color: '#ffffff' }}>
-            Why riders choose Delhi MotoCare
+            Why riders choose AutoVista
           </h2>
           <ul
             style={{

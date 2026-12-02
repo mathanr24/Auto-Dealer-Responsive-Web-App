@@ -55,7 +55,7 @@ export default function VehicleListPage() {
         <div>
           <h1 className="page-title">Vehicle &amp; Service Directory</h1>
           <p className="page-subtitle">
-            Search two-wheelers across Delhi MotoCare hubs, filter by status, and inspect service logs.
+            Search two-wheelers across AutoVista Delhi hubs, filter by status, and inspect service logs.
           </p>
         </div>
         <button
@@ -165,7 +165,7 @@ export default function VehicleListPage() {
         <LoadingSkeleton count={4} />
       ) : isError ? (
         <ErrorBanner
-          message="Could not fetch vehicles from the Delhi MotoCare service API."
+          message="Could not fetch vehicles from the AutoVista service API."
           onRetry={() => {
             setSimulateError(false);
             refetch();

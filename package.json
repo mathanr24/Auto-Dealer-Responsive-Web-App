@@ -1,7 +1,7 @@
 {
-  "name": "delhi-moto-care",
+  "name": "autovista",
   "version": "1.0.0",
-  "description": "Delhi MotoCare - Responsive Two-Wheeler Service Booking & History Tracker",
+  "description": "AutoVista - Responsive Two-Wheeler Service Booking & History Tracker",
   "private": true,
   "type": "module",
   "scripts": {

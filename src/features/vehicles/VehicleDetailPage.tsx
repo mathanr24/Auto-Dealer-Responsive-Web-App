@@ -111,7 +111,7 @@ export default function VehicleDetailPage() {
         {vehicle.serviceHistory.length === 0 ? (
           <EmptyState
             title="No service records yet"
-            description="This two-wheeler has not completed its first periodic service at Delhi MotoCare yet."
+            description="This two-wheeler has not completed its first periodic service at AutoVista yet."
             action={
               <Link to={`/book?vehicleId=${vehicle.id}`} className="btn btn-primary">
                 Schedule First Service

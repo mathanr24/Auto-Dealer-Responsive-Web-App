@@ -6,7 +6,7 @@
   <!-- Desktop -->
   <rect x="24" y="72" width="580" height="520" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
   <rect x="24" y="72" width="580" height="44" rx="10" fill="#0f172a"/>
-  <text x="44" y="99" font-size="13" font-weight="700" fill="#ffffff">Delhi MotoCare — Vehicle Directory</text>
+  <text x="44" y="99" font-size="13" font-weight="700" fill="#ffffff">AutoVista — Vehicle Directory</text>
 
   <!-- Search + Filters -->
   <rect x="44" y="130" width="540" height="84" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>

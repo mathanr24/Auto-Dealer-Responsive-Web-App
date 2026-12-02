@@ -57,7 +57,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                     strokeLinejoin="round"
                   />
                 </svg>
-                <span>Delhi MotoCare</span>
+                <span>AutoVista</span>
               </Link>
 
               <button
@@ -123,7 +123,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             gap: '0.5rem',
           }}
         >
-          <span>Delhi MotoCare Group — Karol Bagh • Okhla Phase II • Rohini Sector 7 • Lajpat Nagar</span>
+          <span>AutoVista Delhi NCR — Karol Bagh • Okhla Phase II • Rohini Sector 7 • Lajpat Nagar</span>
           <span>Two-Wheeler Service &amp; History Tracker</span>
         </div>
       </footer>

@@ -1,4 +1,4 @@
-# Delhi MotoCare — Two-Wheeler Service Booking & History Tracker
+# AutoVista — Two-Wheeler Service Booking & History Tracker
 
 A fast, accessible, mobile-first React + TypeScript front-end application for a fictional Delhi NCR two-wheeler dealership group (**Karol Bagh**, **Okhla Phase II**, **Rohini Sector 7**, and **Lajpat Nagar**).
 

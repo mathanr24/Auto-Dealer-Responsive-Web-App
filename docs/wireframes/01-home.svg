@@ -6,7 +6,7 @@
   <!-- Desktop frame -->
   <rect x="24" y="72" width="580" height="520" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
   <rect x="24" y="72" width="580" height="48" rx="10" fill="#0f172a"/>
-  <text x="44" y="101" font-size="14" font-weight="700" fill="#ffffff">Delhi MotoCare</text>
+  <text x="44" y="101" font-size="14" font-weight="700" fill="#ffffff">AutoVista</text>
   <text x="290" y="101" font-size="11" fill="#cbd5e1">Home   Vehicles   Book Service   Profile   Advisor</text>
 
   <!-- Hero -->
@@ -51,7 +51,7 @@
   <!-- Mobile frame -->
   <rect x="648" y="72" width="280" height="520" rx="22" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
   <rect x="648" y="72" width="280" height="46" rx="18" fill="#0f172a"/>
-  <text x="668" y="100" font-size="13" font-weight="700" fill="#ffffff">Delhi MotoCare</text>
+  <text x="668" y="100" font-size="13" font-weight="700" fill="#ffffff">AutoVista</text>
   <text x="888" y="101" font-size="16" fill="#ffffff">☰</text>
   <rect x="664" y="132" width="248" height="148" rx="8" fill="#e2e8f0"/>
   <text x="678" y="162" font-size="14" font-weight="700" fill="#0f172a">Two-Wheeler Care</text>

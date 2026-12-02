@@ -12,8 +12,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       injectRegister: false,
       manifest: {
-        name: 'Delhi MotoCare — Two-Wheeler Service Tracker',
-        short_name: 'Delhi MotoCare',
+        name: 'AutoVista — Two-Wheeler Service Tracker',
+        short_name: 'AutoVista',
         description:
           'Fast, accessible two-wheeler service booking and history tracker for Delhi NCR dealerships.',
         theme_color: '#0f172a',

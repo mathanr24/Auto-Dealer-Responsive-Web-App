@@ -1,4 +1,4 @@
-# Wireframes — Delhi MotoCare
+# Wireframes — AutoVista
 
 Responsive wireframes (Desktop + 375px Mobile) for all six required screens:
 

@@ -150,7 +150,7 @@ export default function BookingFormPage() {
         <div>
           <h1 className="page-title">Book Two-Wheeler Service</h1>
           <p className="page-subtitle">
-            Complete the 4-step booking form to schedule servicing at a Delhi MotoCare hub.
+            Complete the 4-step booking form to schedule servicing at an AutoVista Delhi hub.
           </p>
         </div>
       </div>
