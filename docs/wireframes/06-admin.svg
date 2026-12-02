@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="960" height="620" fill="#f8fafc"/>
+  <text x="24" y="34" font-size="18" font-weight="700" fill="#0f172a">Wireframe 06 — Service Advisor / Admin View (/admin)</text>
+  <text x="24" y="54" font-size="12" fill="#475569">Advisor queue management, hub &amp; status filters, inline status updates (PATCH), responsive card/table switch</text>
+
+  <!-- Desktop -->
+  <rect x="24" y="72" width="580" height="520" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="24" y="72" width="580" height="44" rx="10" fill="#0f172a"/>
+  <text x="44" y="99" font-size="13" font-weight="700" fill="#ffffff">Delhi MotoCare — Service Advisor Console</text>
+
+  <!-- Summary pills -->
+  <rect x="44" y="130" width="128" height="52" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="58" y="152" font-size="16" font-weight="700" fill="#1e40af">3</text>
+  <text x="58" y="170" font-size="10" fill="#1e3a8a">Scheduled</text>
+  <rect x="182" y="130" width="128" height="52" rx="6" fill="#fef3c7" stroke="#fcd34d"/>
+  <text x="196" y="152" font-size="16" font-weight="700" fill="#92400e">2</text>
+  <text x="196" y="170" font-size="10" fill="#78350f">In Service Bay</text>
+  <rect x="320" y="130" width="128" height="52" rx="6" fill="#dcfce7" stroke="#86efac"/>
+  <text x="334" y="152" font-size="16" font-weight="700" fill="#166534">1</text>
+  <text x="334" y="170" font-size="10" fill="#14532d">Ready for Pickup</text>
+  <rect x="458" y="130" width="126" height="52" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="472" y="152" font-size="16" font-weight="700" fill="#0f172a">4</text>
+  <text x="472" y="170" font-size="10" fill="#475569">Completed</text>
+
+  <!-- Filter bar -->
+  <rect x="44" y="196" width="540" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <rect x="56" y="205" width="210" height="26" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="66" y="222" font-size="10" fill="#64748b">Search booking ID, reg, customer...</text>
+  <rect x="278" y="205" width="140" height="26" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="288" y="222" font-size="10" fill="#334155">Hub: All ▾</text>
+  <rect x="430" y="205" width="142" height="26" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="440" y="222" font-size="10" fill="#334155">Status: All ▾</text>
+
+  <!-- Table rows -->
+  <rect x="44" y="254" width="540" height="32" rx="4" fill="#e2e8f0"/>
+  <text x="56" y="274" font-size="10" font-weight="700" fill="#0f172a">Booking / Vehicle</text>
+  <text x="236" y="274" font-size="10" font-weight="700" fill="#0f172a">Owner &amp; Hub</text>
+  <text x="386" y="274" font-size="10" font-weight="700" fill="#0f172a">Update Status</text>
+
+  <rect x="44" y="290" width="540" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="56" y="314" font-size="11" font-weight="700" fill="#0f172a">#BK-1042 • Honda Activa 6G</text>
+  <text x="56" y="334" font-size="10" fill="#475569">DL-01-AB-4821 • 2026-12-06</text>
+  <text x="236" y="314" font-size="11" fill="#0f172a">Aarav Sharma</text>
+  <text x="236" y="334" font-size="10" fill="#475569">Karol Bagh</text>
+  <rect x="386" y="306" width="176" height="30" rx="4" fill="#ffffff" stroke="#0f766e"/>
+  <text x="398" y="325" font-size="10" fill="#0f172a">Scheduled ▾ (PATCH)</text>
+
+  <rect x="44" y="370" width="540" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="56" y="394" font-size="11" font-weight="700" fill="#0f172a">#BK-1039 • RE Classic 350...</text>
+  <text x="56" y="414" font-size="10" fill="#475569">DL-08-CX-9910 • 2026-12-03</text>
+  <text x="236" y="394" font-size="11" fill="#0f172a">Harshvardhan...</text>
+  <text x="236" y="414" font-size="10" fill="#475569">Okhla Ph-II</text>
+  <rect x="386" y="386" width="176" height="30" rx="4" fill="#fef3c7" stroke="#d97706"/>
+  <text x="398" y="405" font-size="10" fill="#92400e">In Service Bay ▾</text>
+
+  <rect x="44" y="450" width="540" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="56" y="486" font-size="11" fill="#64748b">[Additional Advisor Queue Rows + Empty/Error Fallback]</text>
+
+  <!-- Mobile -->
+  <rect x="648" y="72" width="280" height="520" rx="22" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
+  <rect x="648" y="72" width="280" height="44" rx="18" fill="#0f172a"/>
+  <text x="668" y="99" font-size="13" font-weight="700" fill="#ffffff">Advisor Queue</text>
+  <rect x="664" y="130" width="248" height="32" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="674" y="150" font-size="10" fill="#64748b">Filter queue...</text>
+
+  <rect x="664" y="176" width="248" height="148" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="678" y="200" font-size="12" font-weight="700" fill="#0f172a">#BK-1042 • Activa 6G</text>
+  <text x="678" y="220" font-size="10" fill="#475569">Aarav Sharma • Karol Bagh</text>
+  <text x="678" y="238" font-size="10" fill="#475569">2026-12-06 • 10:00 AM</text>
+  <rect x="678" y="260" width="220" height="32" rx="4" fill="#f1f5f9" stroke="#0f766e"/>
+  <text x="690" y="280" font-size="10" fill="#0f172a">Status: Scheduled ▾</text>
+
+  <rect x="664" y="338" width="248" height="148" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="678" y="362" font-size="12" font-weight="700" fill="#0f172a">#BK-1039 • RE Classic</text>
+  <text x="678" y="382" font-size="10" fill="#475569">Okhla Ph-II • In Service Bay</text>
+</svg>

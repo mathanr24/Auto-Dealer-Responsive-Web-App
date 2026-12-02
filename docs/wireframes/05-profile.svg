@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="960" height="620" fill="#f8fafc"/>
+  <text x="24" y="34" font-size="18" font-weight="700" fill="#0f172a">Wireframe 05 — Owner Profile &amp; Garage (/profile)</text>
+  <text x="24" y="54" font-size="12" fill="#475569">Owner details, saved two-wheelers (with empty garage edge-case toggle), upcoming &amp; past bookings</text>
+
+  <!-- Desktop -->
+  <rect x="24" y="72" width="580" height="520" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="24" y="72" width="580" height="44" rx="10" fill="#0f172a"/>
+  <text x="44" y="99" font-size="13" font-weight="700" fill="#ffffff">Delhi MotoCare — Owner Profile</text>
+
+  <rect x="44" y="132" width="540" height="90" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <circle cx="84" cy="177" r="24" fill="#0f766e"/>
+  <text x="75" y="182" font-size="14" font-weight="700" fill="#ffffff">AS</text>
+  <text x="122" y="166" font-size="14" font-weight="700" fill="#0f172a">Aarav Sharma</text>
+  <text x="122" y="186" font-size="11" fill="#475569">+91 98110 44210 • aarav.sharma@example.in • Preferred: Karol Bagh</text>
+  <rect x="444" y="156" width="124" height="32" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="454" y="176" font-size="10" fill="#334155">Simulate Empty Garage</text>
+
+  <text x="44" y="250" font-size="13" font-weight="700" fill="#0f172a">My Garage (2 Two-Wheelers)</text>
+  <rect x="44" y="264" width="262" height="94" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="58" y="288" font-size="12" font-weight="700" fill="#0f172a">Honda Activa 6G</text>
+  <text x="58" y="308" font-size="10" fill="#475569">DL-01-AB-4821 • Next due: Dec 2026</text>
+  <rect x="58" y="322" width="90" height="24" rx="4" fill="#0f766e"/>
+  <text x="72" y="338" font-size="10" fill="#ffffff">Book Now</text>
+
+  <rect x="322" y="264" width="262" height="94" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="336" y="288" font-size="12" font-weight="700" fill="#0f172a">Ather 450X Gen 3</text>
+  <text x="336" y="308" font-size="10" fill="#475569">DL-04-EV-2094 • Warranty Active</text>
+
+  <text x="44" y="388" font-size="13" font-weight="700" fill="#0f172a">My Service Bookings</text>
+  <rect x="44" y="402" width="540" height="80" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="60" y="426" font-size="12" font-weight="700" fill="#0f172a">Booking #BK-1042 — General Service (Karol Bagh)</text>
+  <text x="60" y="446" font-size="11" fill="#475569">2026-12-06 • 10:00 AM • Honda Activa 6G</text>
+  <rect x="480" y="422" width="84" height="22" rx="11" fill="#dbeafe"/>
+  <text x="494" y="437" font-size="10" font-weight="600" fill="#1e40af">Scheduled</text>
+
+  <rect x="44" y="494" width="540" height="74" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="60" y="520" font-size="12" font-weight="700" fill="#0f172a">Booking #BK-1018 — Brake &amp; EV Check (Okhla)</text>
+  <text x="60" y="540" font-size="11" fill="#475569">2026-10-18 • Ather 450X Gen 3 • Completed</text>
+
+  <!-- Mobile -->
+  <rect x="648" y="72" width="280" height="520" rx="22" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
+  <rect x="648" y="72" width="280" height="44" rx="18" fill="#0f172a"/>
+  <text x="668" y="99" font-size="13" font-weight="700" fill="#ffffff">My Profile</text>
+  <rect x="664" y="130" width="248" height="88" rx="8" fill="#f1f5f9"/>
+  <text x="678" y="156" font-size="13" font-weight="700" fill="#0f172a">Aarav Sharma</text>
+  <text x="678" y="176" font-size="10" fill="#475569">+91 98110 44210 • Karol Bagh</text>
+  <text x="664" y="244" font-size="12" font-weight="700" fill="#0f172a">Saved Bikes</text>
+  <rect x="664" y="256" width="248" height="82" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="678" y="280" font-size="11" font-weight="700" fill="#0f172a">Honda Activa 6G</text>
+  <text x="678" y="300" font-size="10" fill="#475569">DL-01-AB-4821</text>
+  <text x="664" y="366" font-size="12" font-weight="700" fill="#0f172a">Bookings</text>
+  <rect x="664" y="378" width="248" height="90" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="678" y="404" font-size="11" font-weight="700" fill="#0f172a">#BK-1042 • Scheduled</text>
+  <text x="678" y="424" font-size="10" fill="#475569">2026-12-06 • Karol Bagh</text>
+</svg>

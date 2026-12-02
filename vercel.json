@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!api|mockServiceWorker\\.js|sw\\.js|icons/|assets/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
