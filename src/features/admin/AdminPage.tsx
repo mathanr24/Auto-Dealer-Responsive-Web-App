@@ -17,14 +17,12 @@ export default function AdminPage() {
   const [q, setQ] = useState('');
   const [hub, setHub] = useState('all');
   const [status, setStatus] = useState('all');
-  const [simulateError, setSimulateError] = useState(false);
   const [announcement, setAnnouncement] = useState('');
 
   const { data: bookings, isLoading, isError, refetch } = useGetBookingsQuery({
     q,
     hub,
     status,
-    simulateError,
   });
 
   const [updateStatus, { isLoading: isUpdating }] = useUpdateBookingStatusMutation();
@@ -55,14 +53,6 @@ export default function AdminPage() {
             Manage Delhi hub service bays, filter bookings, and update live vehicle statuses.
           </p>
         </div>
-        <button
-          type="button"
-          className={simulateError ? 'btn btn-primary' : 'btn btn-danger-outline'}
-          onClick={() => setSimulateError((prev) => !prev)}
-          aria-pressed={simulateError}
-        >
-          {simulateError ? 'Restore Queue API' : 'Simulate Queue Error'}
-        </button>
       </div>
 
       <div aria-live="polite" className="sr-only">
@@ -145,10 +135,7 @@ export default function AdminPage() {
       ) : isError ? (
         <ErrorBanner
           message="Could not load the service advisor queue."
-          onRetry={() => {
-            setSimulateError(false);
-            refetch();
-          }}
+          onRetry={() => refetch()}
         />
       ) : !bookings || bookings.length === 0 ? (
         <EmptyState

@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useGetVehiclesQuery } from '../../app/api';
 import { VehicleCard } from './VehicleCard';
@@ -11,7 +10,6 @@ const STATUSES = ['Scheduled', 'In Service Bay', 'Ready for Pickup', 'Completed'
 
 export default function VehicleListPage() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const [simulateError, setSimulateError] = useState(false);
 
   const q = searchParams.get('q') ?? '';
   const hub = searchParams.get('hub') ?? 'all';
@@ -28,7 +26,6 @@ export default function VehicleListPage() {
     sort,
     page,
     limit: 4,
-    simulateError,
   });
 
   const updateParam = (key: string, value: string) => {
@@ -45,7 +42,6 @@ export default function VehicleListPage() {
   };
 
   const resetAllFilters = () => {
-    setSimulateError(false);
     setSearchParams({});
   };
 
@@ -58,14 +54,6 @@ export default function VehicleListPage() {
             Search two-wheelers across AutoVista Delhi hubs, filter by status, and inspect service logs.
           </p>
         </div>
-        <button
-          type="button"
-          className={simulateError ? 'btn btn-primary' : 'btn btn-danger-outline'}
-          onClick={() => setSimulateError((prev) => !prev)}
-          aria-pressed={simulateError}
-        >
-          {simulateError ? 'Restore API' : 'Simulate API Error'}
-        </button>
       </div>
 
       <section className="card" style={{ marginBottom: '1.25rem' }} aria-label="Search and filter vehicles">
@@ -166,10 +154,7 @@ export default function VehicleListPage() {
       ) : isError ? (
         <ErrorBanner
           message="Could not fetch vehicles from the AutoVista service API."
-          onRetry={() => {
-            setSimulateError(false);
-            refetch();
-          }}
+          onRetry={() => refetch()}
         />
       ) : !data || data.data.length === 0 ? (
         <EmptyState

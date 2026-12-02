@@ -1,12 +1,14 @@
 import { screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { axe } from 'jest-axe';
+import { http, HttpResponse } from 'msw';
 import { Route, Routes } from 'react-router-dom';
 import VehicleListPage from './VehicleListPage';
 import { renderWithProviders } from '../../test/testUtils';
+import { server } from '../../mocks/server';
 
 describe('VehicleListPage', () => {
-  test('renders vehicle directory, filters, paginates, and handles empty/error states', async () => {
+  test('renders vehicle directory, filters, paginates, and handles empty state', async () => {
     const user = userEvent.setup();
 
     const { container } = renderWithProviders(
@@ -41,9 +43,26 @@ describe('VehicleListPage', () => {
     // Reset filters restores list
     await user.click(screen.getByRole('button', { name: /Reset All Filters/i }));
     expect(await screen.findByText(/Showing 4 of 10 vehicles/i)).toBeInTheDocument();
+  });
 
-    // Simulate API error and recover via Retry
-    await user.click(screen.getByRole('button', { name: /Simulate API Error/i }));
+  test('renders error banner on API failure and recovers on Retry', async () => {
+    const user = userEvent.setup();
+
+    server.use(
+      http.get(
+        '/api/vehicles',
+        () => HttpResponse.json({ message: 'Service unavailable' }, { status: 503 }),
+        { once: true }
+      )
+    );
+
+    renderWithProviders(
+      <Routes>
+        <Route path="/vehicles" element={<VehicleListPage />} />
+      </Routes>,
+      { initialEntries: ['/vehicles'] }
+    );
+
     expect(await screen.findByRole('alert')).toHaveTextContent(/Something went wrong/i);
 
     await user.click(screen.getByRole('button', { name: /Retry/i }));
