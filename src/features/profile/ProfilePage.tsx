@@ -1,12 +1,10 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useGetProfileQuery } from '../../app/api';
 import { StatusBadge } from '../../components/ui/Badge';
 import { EmptyState, ErrorBanner, LoadingSkeleton } from '../../components/layout/PageStatus';
 
 export default function ProfilePage() {
-  const [emptyGarage, setEmptyGarage] = useState(false);
-  const { data, isLoading, isError, refetch } = useGetProfileQuery({ emptyGarage });
+  const { data, isLoading, isError, refetch } = useGetProfileQuery();
 
   if (isLoading) {
     return <LoadingSkeleton count={2} />;
@@ -36,14 +34,6 @@ export default function ProfilePage() {
           <h1 className="page-title">Owner Profile &amp; Garage</h1>
           <p className="page-subtitle">Manage your saved two-wheelers and track upcoming service slots.</p>
         </div>
-        <button
-          type="button"
-          className="btn btn-secondary"
-          onClick={() => setEmptyGarage((prev) => !prev)}
-          aria-pressed={emptyGarage}
-        >
-          {emptyGarage ? 'Show Saved Bikes' : 'Simulate Empty Garage'}
-        </button>
       </div>
 
       <section className="card" style={{ marginBottom: '1.5rem', display: 'flex', flexWrap: 'wrap', gap: '1rem', alignItems: 'center' }}>
